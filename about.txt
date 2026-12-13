@@ -4,3 +4,4 @@ I am learning git
 This line is from my feature branch 
 This line is from branch B 
 This line is from branch A 
+My name is Amna 
