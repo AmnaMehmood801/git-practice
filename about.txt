@@ -2,3 +2,4 @@ Hi, My name is Amna Mehmood
 I am learning git 
  My hobby is reading books and learning new things 
 This line is from my feature branch 
+This line is from branch A 
