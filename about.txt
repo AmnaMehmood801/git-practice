@@ -3,3 +3,4 @@ I am learning git
  My hobby is reading books and learning new things 
 This line is from my feature branch 
 This line is from branch B 
+This line is from branch A 
