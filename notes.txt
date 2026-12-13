@@ -1,1 +1,2 @@
 git switch main, git pull, git commit -m "message" 
+git diff 
